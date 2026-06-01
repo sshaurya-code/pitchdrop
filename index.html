@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050506">
+  <meta name="description" content="PitchDrop — FIFA World Cup 2026 gear. Jerseys, balls, accessories. Limited stock.">
+  <title>PitchDrop — Own The Pitch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ───────────────────────────────────────── -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#" class="nav-logo" aria-label="PitchDrop home">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <circle cx="13" cy="13" r="12" stroke="#00FF87" stroke-width="2"/>
+        <polygon points="13,4 16,10 22,10 17,14 19,20 13,16 7,20 9,14 4,10 10,10" fill="#00FF87"/>
+      </svg>
+      PITCH<span class="logo-accent">DROP</span>
+    </a>
+    <button id="cart-btn" class="cart-btn" aria-label="Open cart, 0 items">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+      </svg>
+      <span id="cart-count" class="cart-count">0</span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────── -->
+  <section id="hero" aria-label="Hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <div class="hero-ball-wrap" aria-hidden="true">
+      <div class="hero-ball">
+        <svg viewBox="0 0 120 120" class="ball-svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="ballGrad" cx="35%" cy="30%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="100%" stop-color="#d0d0d0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#ballGrad)"/>
+          <path d="M60 4 L73 22 L93 16 L95 38 L116 45 L105 62 L116 79 L95 86 L93 108 L73 102 L60 116 L47 102 L27 108 L25 86 L4 79 L15 62 L4 45 L25 38 L27 16 L47 22 Z" fill="#111" opacity="0.15"/>
+          <polygon points="60,20 70,42 95,42 75,58 83,80 60,65 37,80 45,58 25,42 50,42" fill="#111111"/>
+          <polygon points="60,20 50,42 25,42 45,58 37,80 60,65" fill="#000" opacity="0.3"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="#000" stroke-width="2.5" opacity="0.12"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="live-dot" aria-hidden="true"></span>
+        WORLD CUP 2026 · OFFICIAL DROP
+      </p>
+      <h1 class="hero-headline">
+        OWN THE<br>
+        <span class="neon">PITCH</span>
+      </h1>
+      <p class="hero-sub">Premium FIFA gear. Limited stock. Ships worldwide.</p>
+
+      <div id="countdown" class="countdown" aria-label="Countdown to World Cup Final">
+        <div class="cd-cell"><span id="cd-d" class="cd-num">--</span><span class="cd-label">DAYS</span></div>
+        <div class="cd-dot" aria-hidden="true">:</div>
+        <div class="cd-cell"><span id="cd-h" class="cd-num">--</span><span class="cd-label">HRS</span></div>
+        <div class="cd-dot" aria-hidden="true">:</div>
+        <div class="cd-cell"><span id="cd-m" class="cd-num">--</span><span class="cd-label">MIN</span></div>
+        <div class="cd-dot" aria-hidden="true">:</div>
+        <div class="cd-cell"><span id="cd-s" class="cd-num">--</span><span class="cd-label">SEC</span></div>
+      </div>
+
+      <a href="#jerseys" class="btn-hero">
+        SHOP THE DROP
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="hero-proof">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#FFD700" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        4.9 · 2,847 sold this week
+      </p>
+    </div>
+  </section>
+
+  <!-- ── URGENCY TICKER ────────────────────────────────── -->
+  <div class="urgency-ticker" role="marquee" aria-label="Offers">
+    <div class="ticker-inner">
+      <span>⚡ FLASH SALE — LIMITED TIME</span>
+      <span aria-hidden="true">•</span>
+      <span>FREE SHIPPING OVER $49</span>
+      <span aria-hidden="true">•</span>
+      <span id="ticker-viewing">3 PEOPLE VIEWING NOW</span>
+      <span aria-hidden="true">•</span>
+      <span>WORLD CUP 2026 OFFICIAL GEAR</span>
+      <span aria-hidden="true">•</span>
+      <span>⚡ FLASH SALE — LIMITED TIME</span>
+      <span aria-hidden="true">•</span>
+      <span>FREE SHIPPING OVER $49</span>
+      <span aria-hidden="true">•</span>
+      <span>WORLD CUP 2026 OFFICIAL GEAR</span>
+      <span aria-hidden="true">•</span>
+    </div>
+  </div>
+
+  <!-- ── JERSEYS ───────────────────────────────────────── -->
+  <section id="jerseys" class="product-section reveal" aria-label="Jersey Collection">
+    <div class="section-head">
+      <span class="section-tag" style="--tag-color:#FFD700">JERSEYS</span>
+      <h2 class="section-title">JERSEY<br>COLLECTION</h2>
+      <p class="section-sub">Rep your nation. Official 2026 kits.</p>
+    </div>
+    <div class="cards-row" role="list">
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-red">Only 2 left</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1a00,#3a3a00)">
+          <span class="card-img-text" style="color:#FFD700">🇧🇷 Brazil</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Brazil Home Jersey</h3>
+          <p class="card-sub-text">2026 World Cup Edition</p>
+          <div class="card-price-row">
+            <span class="price">$49.99</span>
+            <span class="price-old">$89.99</span>
+            <span class="price-off">-44%</span>
+          </div>
+          <p class="card-sold">⚡ 287 sold in last 24h</p>
+          <button class="btn-cart" data-product="brazil-jersey" data-stock="2" aria-label="Add Brazil Home Jersey to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-red">Only 3 left</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#000033,#001066)">
+          <span class="card-img-text" style="color:#4169E1">🇫🇷 France</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">France Away Jersey</h3>
+          <p class="card-sub-text">Les Bleus · Limited Run</p>
+          <div class="card-price-row">
+            <span class="price">$54.99</span>
+            <span class="price-old">$99.99</span>
+            <span class="price-off">-45%</span>
+          </div>
+          <p class="card-sold">⚡ 241 sold in last 24h</p>
+          <button class="btn-cart" data-product="france-jersey" data-stock="3" aria-label="Add France Away Jersey to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-green">Bestseller</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#001a44,#003080)">
+          <span class="card-img-text" style="color:#75AADB">🇦🇷 Argentina</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Argentina Third Kit</h3>
+          <p class="card-sub-text">Albiceleste · World Champs</p>
+          <div class="card-price-row">
+            <span class="price">$52.99</span>
+            <span class="price-old">$94.99</span>
+            <span class="price-off">-44%</span>
+          </div>
+          <p class="card-sold">⚡ 193 sold in last 24h</p>
+          <button class="btn-cart" data-product="argentina-jersey" data-stock="8" aria-label="Add Argentina Third Kit to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-red">Only 1 left</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0000,#440000)">
+          <span class="card-img-text" style="color:#CC0000">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">England Home Jersey</h3>
+          <p class="card-sub-text">Three Lions · 2026</p>
+          <div class="card-price-row">
+            <span class="price">$47.99</span>
+            <span class="price-old">$84.99</span>
+            <span class="price-off">-44%</span>
+          </div>
+          <p class="card-sold">⚡ 178 sold in last 24h</p>
+          <button class="btn-cart" data-product="england-jersey" data-stock="1" aria-label="Add England Home Jersey to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── FLASH SALE BANNER ─────────────────────────────── -->
+  <div class="flash-banner reveal">
+    <div class="flash-inner">
+      <span class="flash-label">⚡ FLASH SALE ENDS IN</span>
+      <span id="flash-timer" class="flash-time" aria-live="polite">--:--:--</span>
+      <span class="flash-label">· USE CODE <strong>PITCH26</strong></span>
+    </div>
+  </div>
+
+  <!-- ── BALLS ─────────────────────────────────────────── -->
+  <section id="balls" class="product-section reveal" aria-label="Match Balls">
+    <div class="section-head">
+      <span class="section-tag" style="--tag-color:#2563EB">BALLS</span>
+      <h2 class="section-title">MATCH<br>BALLS</h2>
+      <p class="section-sub">Pro-grade. World Cup spec. Game-ready.</p>
+    </div>
+    <div class="cards-row" role="list">
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-red">Only 4 left</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#050506,#0a1020)">
+          <div class="ball-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 80 80" width="64" height="64">
+              <circle cx="40" cy="40" r="36" fill="#fff" stroke="#00FF87" stroke-width="2"/>
+              <polygon points="40,14 48,30 64,30 51,41 56,57 40,47 24,57 29,41 16,30 32,30" fill="#111"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">FIFA 2026 Match Ball</h3>
+          <p class="card-sub-text">Tournament Spec · Size 5</p>
+          <div class="card-price-row">
+            <span class="price">$79.99</span>
+            <span class="price-old">$149.99</span>
+            <span class="price-off">-47%</span>
+          </div>
+          <p class="card-sold">⚡ 312 sold in last 24h</p>
+          <button class="btn-cart" data-product="match-ball" data-stock="4" aria-label="Add FIFA 2026 Match Ball to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-green">Top Pick</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#0a1020,#0a2040)">
+          <div class="ball-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 80 80" width="64" height="64">
+              <circle cx="40" cy="40" r="36" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+              <polygon points="40,14 48,30 64,30 51,41 56,57 40,47 24,57 29,41 16,30 32,30" fill="#2563EB" opacity="0.7"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Pro Training Ball</h3>
+          <p class="card-sub-text">Durable · All Surfaces · Size 5</p>
+          <div class="card-price-row">
+            <span class="price">$34.99</span>
+            <span class="price-old">$59.99</span>
+            <span class="price-off">-42%</span>
+          </div>
+          <p class="card-sold">⚡ 204 sold in last 24h</p>
+          <button class="btn-cart" data-product="training-ball" data-stock="12" aria-label="Add Pro Training Ball to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="product-card reveal-card" role="listitem">
+        <div class="card-badge badge-red">Only 2 left</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0800,#3a1800)">
+          <div class="ball-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 80 80" width="64" height="64">
+              <circle cx="40" cy="40" r="36" fill="#fff" stroke="#FF6B35" stroke-width="2"/>
+              <polygon points="40,14 48,30 64,30 51,41 56,57 40,47 24,57 29,41 16,30 32,30" fill="#FF6B35" opacity="0.6"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Street Football</h3>
+          <p class="card-sub-text">Grippy · Outdoor · Size 4</p>
+          <div class="card-price-row">
+            <span class="price">$24.99</span>
+            <span class="price-old">$44.99</span>
+            <span class="price-off">-44%</span>
+          </div>
+          <p class="card-sold">⚡ 156 sold in last 24h</p>
+          <button class="btn-cart" data-product="street-ball" data-stock="2" aria-label="Add Street Football to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── ACCESSORIES ───────────────────────────────────── -->
+  <section id="accessories" class="product-section reveal" aria-label="Accessories">
+    <div class="section-head">
+      <span class="section-tag" style="--tag-color:#75AADB">ACCESSORIES</span>
+      <h2 class="section-title">FULL<br>KIT UP</h2>
+      <p class="section-sub">Everything you need to dominate.</p>
+    </div>
+    <div class="accs-grid" role="list">
+
+      <article class="acc-card reveal-card" role="listitem">
+        <div class="acc-img" style="background:linear-gradient(135deg,#050520,#0a1a40)">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#75AADB" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="acc-body">
+          <div class="card-badge badge-red" style="position:static;display:inline-block;margin-bottom:6px">Only 5 left</div>
+          <h3 class="card-name">Pro Shin Guard Set</h3>
+          <div class="card-price-row"><span class="price">$22.99</span><span class="price-old">$39.99</span><span class="price-off">-43%</span></div>
+          <button class="btn-cart" data-product="shin-guards" data-stock="5" aria-label="Add Pro Shin Guard Set to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="acc-card reveal-card" role="listitem">
+        <div class="acc-img" style="background:linear-gradient(135deg,#1a1a00,#3a3000)">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <div class="acc-body">
+          <div class="card-badge badge-green" style="position:static;display:inline-block;margin-bottom:6px">Fan Fave</div>
+          <h3 class="card-name">WC 2026 Poster Pack</h3>
+          <div class="card-price-row"><span class="price">$29.99</span><span class="price-old">$54.99</span><span class="price-off">-45%</span></div>
+          <button class="btn-cart" data-product="poster-pack" data-stock="30" aria-label="Add WC 2026 Poster Pack to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="acc-card reveal-card" role="listitem">
+        <div class="acc-img" style="background:linear-gradient(135deg,#001a00,#003300)">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#00FF87" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 9h8M8 12h5M8 15h3"/></svg>
+        </div>
+        <div class="acc-body">
+          <div class="card-badge badge-red" style="position:static;display:inline-block;margin-bottom:6px">Only 3 left</div>
+          <h3 class="card-name">Pro GK Gloves</h3>
+          <div class="card-price-row"><span class="price">$31.99</span><span class="price-old">$59.99</span><span class="price-off">-47%</span></div>
+          <button class="btn-cart" data-product="gk-gloves" data-stock="3" aria-label="Add Pro Goalkeeper Gloves to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+      <article class="acc-card reveal-card" role="listitem">
+        <div class="acc-img" style="background:linear-gradient(135deg,#1a001a,#330033)">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E11D48" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="acc-body">
+          <h3 class="card-name">Captain's Armband</h3>
+          <div class="card-price-row"><span class="price">$8.99</span><span class="price-old">$14.99</span><span class="price-off">-40%</span></div>
+          <button class="btn-cart" data-product="armband" data-stock="50" aria-label="Add Captain's Armband to cart">ADD TO CART</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── SOCIAL PROOF ──────────────────────────────────── -->
+  <section id="social-proof" class="reveal" aria-label="Reviews and stats">
+    <div class="stats-bar">
+      <div class="stat"><span class="stat-num">4,821</span><span class="stat-label">SOLD TODAY</span></div>
+      <div class="stat-div" aria-hidden="true"></div>
+      <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">RATING</span></div>
+      <div class="stat-div" aria-hidden="true"></div>
+      <div class="stat"><span class="stat-num">48H</span><span class="stat-label">DELIVERY</span></div>
+    </div>
+
+    <div class="reviews-section">
+      <h2 class="section-title-center">WHAT THE <span class="neon">FANS</span> SAY</h2>
+      <div class="reviews-list">
+
+        <article class="review-card reveal-card">
+          <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+          <p class="review-text">"Arrived in 2 days, quality is insane. The Brazil jersey looks exactly like the real deal. My friends keep asking where I got it."</p>
+          <div class="review-author">
+            <div class="review-av" style="background:linear-gradient(135deg,#FFD700,#00FF87)">J</div>
+            <div><strong>Jake M.</strong><span>London, UK</span></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal-card">
+          <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+          <p class="review-text">"Bought the match ball for my son. He absolutely loves it. Stitching is perfect, feels professional-grade. Will definitely order again!"</p>
+          <div class="review-author">
+            <div class="review-av" style="background:linear-gradient(135deg,#2563EB,#00FF87)">S</div>
+            <div><strong>Sofia R.</strong><span>Barcelona, Spain</span></div>
+          </div>
+        </article>
+
+        <article class="review-card reveal-card">
+          <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+          <p class="review-text">"Got the Argentina kit before the World Cup starts. The website is clean, checkout was smooth, packaging was premium. 10/10."</p>
+          <div class="review-author">
+            <div class="review-av" style="background:linear-gradient(135deg,#75AADB,#E11D48)">M</div>
+            <div><strong>Marcus T.</strong><span>São Paulo, Brazil</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-logo">
+      <svg width="28" height="28" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <circle cx="13" cy="13" r="12" stroke="#00FF87" stroke-width="2"/>
+        <polygon points="13,4 16,10 22,10 17,14 19,20 13,16 7,20 9,14 4,10 10,10" fill="#00FF87"/>
+      </svg>
+      PITCH<span class="logo-accent">DROP</span>
+    </div>
+
+    <div class="footer-email-block">
+      <h2 class="footer-cta-h">GET EXCLUSIVE DROPS</h2>
+      <p class="footer-cta-sub">Early access. No spam, ever.</p>
+      <form id="email-form" class="email-row" novalidate>
+        <label for="email-in" class="sr-only">Email address</label>
+        <input type="email" id="email-in" name="email" placeholder="your@email.com" autocomplete="email" required aria-required="true">
+        <button type="submit" class="btn-join">JOIN</button>
+      </form>
+      <p id="email-msg" class="email-msg" aria-live="polite"></p>
+    </div>
+
+    <nav class="footer-socials" aria-label="Social media links">
+      <a href="#" class="social-btn" aria-label="Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="#" class="social-btn" aria-label="TikTok">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+      </a>
+      <a href="#" class="social-btn" aria-label="Twitter/X">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.736l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+    </nav>
+
+    <p class="footer-legal">© 2026 PitchDrop. All rights reserved.<br>Not affiliated with FIFA. Fan merchandise.</p>
+  </footer>
+
+  <!-- ── STICKY CART BAR ───────────────────────────────── -->
+  <div id="cart-bar" class="cart-bar" role="complementary" aria-label="Cart" hidden>
+    <button id="cart-bar-btn" class="cart-bar-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      CART (<span id="bar-count">0</span>) — CHECKOUT
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- ── TOAST CONTAINER ───────────────────────────────── -->
+  <div id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
